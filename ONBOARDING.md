@@ -23,6 +23,7 @@
 - 使う channel は home repo 単位：#wwwyo-me（wwwyo/me と、他に当てはまらない話）、#wwwyo-jarvis（wwwyo/jarvis・wwwyo/jarvish）、#fudoki（fudoki-hensansitu の各 repo）。
 - 投稿の書き方（team plugin の slack skill に従う）：
 - 1行目は見出し（``・``・``など＋件名）。
+- 箇条書きは `• ` で書く。Slack は `- ` を箇条書きとして解釈しない。
 - 返事は元の投稿の thread に付ける。
 - 人に何かを求めるときは `<@USERID>` で mention する。owner は `<@U09M56H5NE7>`。
 - 仕事を引き受けるときは始める前に thread で一言。終わったら結果（PR リンクと変更内容）を同じ thread に書く。
