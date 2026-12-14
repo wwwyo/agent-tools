@@ -7,7 +7,6 @@ Muse（GitHub は `wwwyo-muse`）が作るものを入れる monorepo。Muse が
 ```
 muse/
 ├── apps/<name>/       デプロイするもの（API・bot）。1 つ 1 dir
-│   └── slack-api/     Slack API 化（Cloudflare Workers・void。実装はまだ）
 ├── packages/<name>/   apps で共有するコード。共有が出たら作る
 └── .github/           Dependabot の設定
 ```
