@@ -1,11 +1,11 @@
-# muse
+# agent-tools
 
-Muse（GitHub は `wwwyo-muse`）が作るものを入れる monorepo。Muse が作るものは、新しい repo を立てずにここへ足す。
+agent 共通の操作（tools）を入れる monorepo。Muse だけでなく、チームの bot が同じ操作を使う。新しい操作は、新しい repo を立てずにここへ足す。
 
 ## ディレクトリ構造
 
 ```
-muse/
+agent-tools/
 ├── apps/<name>/       デプロイするもの（API・bot）。1 つ 1 dir
 ├── packages/<name>/   apps で共有するコード。共有が出たら作る
 └── .github/           Dependabot の設定
