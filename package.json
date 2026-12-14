@@ -1,5 +1,5 @@
 {
-  "name": "muse",
+  "name": "agent-tools",
   "private": true,
   "type": "module",
   "workspaces": [

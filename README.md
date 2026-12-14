@@ -1,6 +1,6 @@
-# muse
+# agent-tools
 
-Muse が作るものを置く monorepo です。Muse は AI agent で、GitHub では [`wwwyo-muse`](https://github.com/wwwyo-muse) として動きます。
+agent 共通の操作（tools）を置く monorepo です。Muse・Jarvis・Duet・Lead など、チームの bot が同じ操作を使います。Muse は AI agent で、GitHub では [`wwwyo-muse`](https://github.com/wwwyo-muse) として動きます。
 
 | 場所 | 中身 | 状態 |
 | --- | --- | --- |
